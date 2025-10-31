@@ -1,0 +1,13 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+
+# Use a newer numpy version that claims 3.13 support
+numpy==2.3.0
+
+pydantic==2.9.2
+streamlit==1.39.0
+
+# PDF library (avoid heavy dependencies)
+pypdf==4.3.1
